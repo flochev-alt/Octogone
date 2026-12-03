@@ -199,7 +199,7 @@ insert into public.fighters (id, nom, categorie, taille, allonge, victoires, def
   ('f196', 'Yan Xiaonan', 'Poids paille feminin', 165, 160, 19, 6, 0, 42, 5, 53, 45, 73, 65, 1, 9, 5, 0, 0, 10, '1989-06-16', array['sanda', 'muaythai']::text[]),
   ('f197', 'Fatima Kline', 'Poids paille feminin', 168, 170, 10, 1, 0, 40, 10, 50, 48, 67, 65, 0, 4, 1, 0, 0, 5, '2000-07-12', array['boxe', 'jjb']::text[]),
   ('f198', 'Loopy Godinez', 'Poids paille feminin', 157, 155, 15, 6, 0, 7, 13, 80, 49, 39, 77, 0, 10, 6, 0, 0, 9, '1993-09-06', array['judo', 'jjb']::text[]),
-  ('f199', 'Alexia Thainara', 'Poids paille feminin', 163, 170, 15, 1, 0, 0, 53, 47, 52, 48, null, 0, 4, 0, 0, 0, 8, '1997-11-20', array['jjb']::text[]),
+  ('f199', 'Alexia Thainara', 'Poids paille feminin', 163, 170, 15, 1, 0, 0, 53, 47, 52, 48, null, 0, 4, 0, 0, 0, 8, '1995-11-20', array['jjb']::text[]),
   ('f200', 'Jéssica Andrade', 'Poids paille feminin', 157, 157, 26, 15, 0, 38, 31, 31, 49, 54, 75, 0, 17, 13, 0, 0, null, '1991-09-25', array['jjb', 'judo']::text[]),
   ('f201', 'Tabatha Ricci', 'Poids paille feminin', 157, 155, 12, 5, 0, 17, 25, 58, 36, 35, 54, 0, 7, 5, 0, 0, 12, '1995-02-21', array['jjb', 'judo']::text[]),
   ('f202', 'Amanda Lemos', 'Poids paille feminin', 163, 165, 15, 7, 1, 53, 20, 27, 55, 58, 63, 0, 9, 7, 0, 0, 13, '1987-05-22', array['boxe', 'jjb']::text[]),
