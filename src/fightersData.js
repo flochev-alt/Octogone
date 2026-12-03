@@ -1,6 +1,6 @@
 // Données vérifiées manuellement (voir combattants-template.csv) — combattants (classement UFC actuel de chaque catégorie + autres combattants notables)
 // avec leurs vraies stats. victoires/defaites/nuls/nc = bilan pro complet,
-// ufcV/ufcD/ufcN/ufcNc = bilan à l'UFC uniquement (mis à jour le 2 déc. 2026).
+// ufcV/ufcD/ufcN/ufcNc = bilan à l'UFC uniquement (mis à jour le 3 déc. 2026).
 // rang = classement UFC officiel (0 = champion, 1-15, null = non classé) au 26 oct. 2026, d'après ufc-fr.com.
 // naissance = date de naissance (ufc-fr.com, sinon Wikipédia) : l'âge affiché est calculé à partir d'elle.
 // style = disciplines de base, la principale en premier (clés traduites dans i18n.js, STYLE_LABELS),
@@ -205,7 +205,7 @@ export const FIGHTERS = [
   { id: "f196", nom: "Yan Xiaonan", categorie: "Poids paille feminin", taille: 165, allonge: 160, victoires: 19, defaites: 6, nuls: 0, ko: 42, sub: 5, dec: 53, striking: 45, tdAcc: 73, tdDef: 65, nc: 1, ufcV: 9, ufcD: 5, ufcN: 0, ufcNc: 0, rang: 10, naissance: "1989-06-16", style: ["sanda","muaythai"] },
   { id: "f197", nom: "Fatima Kline", categorie: "Poids paille feminin", taille: 168, allonge: 170, victoires: 10, defaites: 1, nuls: 0, ko: 40, sub: 10, dec: 50, striking: 48, tdAcc: 67, tdDef: 65, nc: 0, ufcV: 4, ufcD: 1, ufcN: 0, ufcNc: 0, rang: 5, naissance: "2000-07-12", style: ["boxe","jjb"] },
   { id: "f198", nom: "Loopy Godinez", categorie: "Poids paille feminin", taille: 157, allonge: 155, victoires: 15, defaites: 6, nuls: 0, ko: 7, sub: 13, dec: 80, striking: 49, tdAcc: 39, tdDef: 77, nc: 0, ufcV: 10, ufcD: 6, ufcN: 0, ufcNc: 0, rang: 9, naissance: "1993-09-06", style: ["judo","jjb"] },
-  { id: "f199", nom: "Alexia Thainara", categorie: "Poids paille feminin", taille: 163, allonge: 170, victoires: 15, defaites: 1, nuls: 0, ko: 0, sub: 53, dec: 47, striking: 52, tdAcc: 48, tdDef: null, nc: 0, ufcV: 4, ufcD: 0, ufcN: 0, ufcNc: 0, rang: 8, naissance: "1997-11-20", style: ["jjb"] },
+  { id: "f199", nom: "Alexia Thainara", categorie: "Poids paille feminin", taille: 163, allonge: 170, victoires: 15, defaites: 1, nuls: 0, ko: 0, sub: 53, dec: 47, striking: 52, tdAcc: 48, tdDef: null, nc: 0, ufcV: 4, ufcD: 0, ufcN: 0, ufcNc: 0, rang: 8, naissance: "1995-11-20", style: ["jjb"] },
   { id: "f200", nom: "Jéssica Andrade", categorie: "Poids paille feminin", taille: 157, allonge: 157, victoires: 26, defaites: 15, nuls: 0, ko: 38, sub: 31, dec: 31, striking: 49, tdAcc: 54, tdDef: 75, nc: 0, ufcV: 17, ufcD: 13, ufcN: 0, ufcNc: 0, rang: null, naissance: "1991-09-25", style: ["jjb","judo"] },
   { id: "f201", nom: "Tabatha Ricci", categorie: "Poids paille feminin", taille: 157, allonge: 155, victoires: 12, defaites: 5, nuls: 0, ko: 17, sub: 25, dec: 58, striking: 36, tdAcc: 35, tdDef: 54, nc: 0, ufcV: 7, ufcD: 5, ufcN: 0, ufcNc: 0, rang: 12, naissance: "1995-02-21", style: ["jjb","judo"] },
   { id: "f202", nom: "Amanda Lemos", categorie: "Poids paille feminin", taille: 163, allonge: 165, victoires: 15, defaites: 7, nuls: 1, ko: 53, sub: 20, dec: 27, striking: 55, tdAcc: 58, tdDef: 63, nc: 0, ufcV: 9, ufcD: 7, ufcN: 0, ufcNc: 0, rang: 13, naissance: "1987-05-22", style: ["boxe","jjb"] },
