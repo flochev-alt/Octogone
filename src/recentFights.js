@@ -1821,4 +1821,20 @@ export const RECENT_FIGHTS = {
     { opponent: "Stewart Nicoll", result: "V", method: "TKO", event: "UFC Fight Night : Moicano vs. Duncan" },
     { opponent: "Alden Coria", result: "D", method: "TKO", event: "Noche UFC" },
   ],
+  // Kyler Phillips
+  f243: [
+    { opponent: "Charles Jourdain", result: "D", method: "Décision unanime", event: "UFC Fight Night : Burns vs. Malott" },
+    { opponent: "Vinicius Oliveira", result: "D", method: "Décision unanime", event: "UFC 318" },
+    { opponent: "Rob Font", result: "D", method: "Décision unanime", event: "UFC Fight Night : Hernandez vs. Pereira" },
+    { opponent: "Pedro Munhoz", result: "V", method: "Décision unanime", event: "UFC 299" },
+    { opponent: "Raoni Barcelos", result: "V", method: "Décision unanime", event: "UFC on ESPN : Sandhagen vs. Font" },
+  ],
+  // Ethyn Ewing
+  f244: [
+    { opponent: "Rafael Estevam", result: "V", method: "TKO", event: "UFC Fight Night : Moicano vs. Duncan" },
+    { opponent: "Malcolm Wellmaker", result: "V", method: "Décision unanime", event: "UFC 322" },
+    { opponent: "Billy Brand", result: "V", method: "KO", event: "A1 Combat 32" },
+    { opponent: "Santos Verdinez", result: "V", method: "KO", event: "LFA 200" },
+    { opponent: "Brandon Carrillo", result: "V", method: "TKO", event: "LXF 20" },
+  ],
 };

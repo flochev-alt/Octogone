@@ -1,6 +1,6 @@
 // Données vérifiées manuellement (voir combattants-template.csv) — combattants (classement UFC actuel de chaque catégorie + autres combattants notables)
 // avec leurs vraies stats. victoires/defaites/nuls/nc = bilan pro complet,
-// ufcV/ufcD/ufcN/ufcNc = bilan à l'UFC uniquement (mis à jour le 3 déc. 2026).
+// ufcV/ufcD/ufcN/ufcNc = bilan à l'UFC uniquement (mis à jour le 7 déc. 2026).
 // rang = classement UFC officiel (0 = champion, 1-15, null = non classé) au 26 oct. 2026, d'après ufc-fr.com.
 // naissance = date de naissance (ufc-fr.com, sinon Wikipédia) : l'âge affiché est calculé à partir d'elle.
 // style = disciplines de base, la principale en premier (clés traduites dans i18n.js, STYLE_LABELS),
@@ -252,4 +252,6 @@ export const FIGHTERS = [
   { id: "f240", nom: "Aleksandre Topuria", categorie: "Poids coq", taille: 170, allonge: 173, victoires: 7, defaites: 2, nuls: 0, ko: 43, sub: 29, dec: 28, striking: 50, tdAcc: 33, tdDef: 100, nc: 0, ufcV: 2, ufcD: 1, ufcN: 0, ufcNc: 0, rang: null, naissance: null, style: ["boxe"] },
   { id: "f241", nom: "Santiago Luna", categorie: "Poids coq", taille: 175, allonge: 188, victoires: 9, defaites: 1, nuls: 0, ko: 33, sub: 44, dec: 23, striking: 45, tdAcc: 63, tdDef: 57, nc: 0, ufcV: 3, ufcD: 1, ufcN: 0, ufcNc: 0, rang: null, naissance: "2004-08-06", style: ["mma"] },
   { id: "f242", nom: "Alessandro Costa", categorie: "Poids mouche", taille: 163, allonge: 170, victoires: 17, defaites: 6, nuls: 0, ko: 41, sub: 41, dec: 18, striking: 48, tdAcc: 45, tdDef: 70, nc: 0, ufcV: 5, ufcD: 4, ufcN: 0, ufcNc: 0, rang: null, naissance: null, style: ["jjb"] },
+  { id: "f243", nom: "Kyler Phillips", categorie: "Poids coq", taille: 173, allonge: 183, victoires: 12, defaites: 5, nuls: 0, ko: 42, sub: 17, dec: 41, striking: 43, tdAcc: 47, tdDef: 75, nc: 0, ufcV: 5, ufcD: 5, ufcN: 0, ufcNc: 0, rang: null, naissance: "1995-06-12", style: ["lutte","jjb"] },
+  { id: "f244", nom: "Ethyn Ewing", categorie: "Poids coq", taille: 168, allonge: 175, victoires: 10, defaites: 2, nuls: 0, ko: 70, sub: 10, dec: 20, striking: 55, tdAcc: 60, tdDef: 100, nc: 0, ufcV: 2, ufcD: 0, ufcN: 0, ufcNc: 0, rang: null, naissance: null, style: ["lutte","boxe"] },
 ];

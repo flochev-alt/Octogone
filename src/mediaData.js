@@ -34,6 +34,7 @@ export const UPCOMING = [
   {
     iso: "2026-12-12",
     name: "UFC 335",
+    start: "2026-12-13T02:00:00Z",
     location: "T-Mobile Arena, Las Vegas",
     main: {
       fr: "Charles Oliveira vs. Diego Lopes (poids léger) — titre BMF",
@@ -49,6 +50,8 @@ export const UPCOMING = [
       { a: "Charles Oliveira", b: "Diego Lopes", cat: "Poids leger", belt: { fr: "Titre BMF", en: "BMF title", es: "Título BMF" } },
       { a: "Alex Pereira", b: "Sergei Pavlovich", cat: "Poids lourd" },
       { a: "Brandon Moreno", b: "Charles Johnson", cat: "Poids mouche" },
+      { a: "Kyler Phillips", b: "Ethyn Ewing", cat: "Poids coq" },
+      { a: "Jacqueline Cavalcanti", b: "Michelle Montague", cat: "Poids coq feminin", part: "early" },
     ],
     fighters: ["Charles Oliveira", "Diego Lopes"],
     highlight: true,
