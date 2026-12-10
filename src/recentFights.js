@@ -637,11 +637,11 @@ export const RECENT_FIGHTS = {
   ],
   // Israel Adesanya
   f080: [
+    { opponent: "Roman Kopylov", result: "D", method: "Décision unanime", event: "UFC Fight Night : Adesanya vs. Kopylov" },
     { opponent: "Joe Pyfer", result: "D", method: "TKO", event: "UFC Fight Night : Adesanya vs. Pyfer" },
     { opponent: "Nassourdine Imavov", result: "D", method: "TKO", event: "UFC Fight Night : Adesanya vs. Imavov" },
     { opponent: "Dricus du Plessis", result: "D", method: "Soumission", event: "UFC 305" },
     { opponent: "Sean Strickland", result: "D", method: "Décision unanime", event: "UFC 293" },
-    { opponent: "Alex Pereira", result: "V", method: "KO", event: "UFC 287" },
   ],
   // Christian Leroy Duncan
   f081: [
@@ -693,11 +693,11 @@ export const RECENT_FIGHTS = {
   ],
   // Roman Kopylov
   f087: [
+    { opponent: "Israel Adesanya", result: "V", method: "Décision unanime", event: "UFC Fight Night : Adesanya vs. Kopylov" },
     { opponent: "Ateba Gautier", result: "V", method: "TKO", event: "UFC 332" },
     { opponent: "Marco Tulio", result: "V", method: "Décision unanime", event: "UFC 328" },
     { opponent: "Gregory Rodrigues", result: "D", method: "Décision unanime", event: "UFC 322" },
     { opponent: "Paulo Costa", result: "D", method: "Décision unanime", event: "UFC 318" },
-    { opponent: "Chris Curtis", result: "V", method: "TKO", event: "UFC Fight Night : Dern vs. Ribas 2" },
   ],
   // Edmen Shahbazyan
   f088: [
@@ -709,11 +709,11 @@ export const RECENT_FIGHTS = {
   ],
   // Ian Machado Garry
   f089: [
+    { opponent: "Yaroslav Amosov", result: "V", method: "TKO", event: "UFC Fight Night : Adesanya vs. Kopylov" },
     { opponent: "Islam Makhachev", result: "D", method: "Décision unanime", event: "UFC 330" },
     { opponent: "Belal Muhammad", result: "V", method: "Décision unanime", event: "UFC Fight Night : Tsarukyan vs. Hooker" },
     { opponent: "Carlos Prates", result: "V", method: "Décision unanime", event: "UFC on ESPN : Machado Garry vs. Prates" },
     { opponent: "Shavkat Rakhmonov", result: "D", method: "Décision unanime", event: "UFC 310" },
-    { opponent: "Michael Page", result: "V", method: "Décision unanime", event: "UFC 303" },
   ],
   // Carlos Prates
   f090: [
@@ -781,11 +781,11 @@ export const RECENT_FIGHTS = {
   ],
   // Yaroslav Amosov
   f098: [
+    { opponent: "Ian Machado Garry", result: "D", method: "TKO", event: "UFC Fight Night : Adesanya vs. Kopylov" },
     { opponent: "Joel Álvarez", result: "V", method: "Soumission", event: "UFC 328" },
     { opponent: "Neil Magny", result: "V", method: "Soumission", event: "UFC on ESPN : Royval vs. Kape" },
     { opponent: "Curtis Millender", result: "V", method: "Soumission", event: "Cage Fury FC 140" },
     { opponent: "Jason Jackson", result: "D", method: "KO", event: "Bellator 301" },
-    { opponent: "Logan Storley", result: "V", method: "Décision unanime", event: "Bellator 291" },
   ],
   // Uroš Medić
   f099: [
@@ -989,11 +989,11 @@ export const RECENT_FIGHTS = {
   ],
   // Pavel Andrusca
   f124: [
+    { opponent: "Mahammadali Osmanli", result: "V", method: "Décision partagée", event: "UFC Fight Night : Adesanya vs. Kopylov" },
     { opponent: "Nathaniel Wood", result: "V", method: "Décision unanime", event: "UFC Paris : Hooker vs. Parnasse" },
     { opponent: "Pengchu Gexi", result: "V", method: "KO", event: "UAE Warriors 72" },
     { opponent: "Zhawupasi Daermisi", result: "V", method: "KO", event: "UAE Warriors 65" },
     { opponent: "Thyago Silva Nascimento", result: "V", method: "Soumission", event: "Vendetta Fight Nights 45" },
-    { opponent: "Eriquis Camilo Soares", result: "V", method: "TKO", event: "Vendetta Fight Nights 43" },
   ],
   // Joanderson Brito
   f125: [
