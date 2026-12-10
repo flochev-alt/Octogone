@@ -62,6 +62,26 @@ export const UPCOMING = [
 // "UFC Fight Night : X" garde l'espace avant les deux-points en français uniquement.
 export const RECENT_CARDS = [
   {
+    iso: "2026-12-05",
+    name: "UFC Fight Night : Adesanya vs. Kopylov",
+    location: "ANB Arena, Riyad",
+    results: [
+      { fight: "Roman Kopylov def. Israel Adesanya", method: "Décision unanime", note: { fr: "Main event · 49-46, 48-47, 48-47", en: "Main event · 49-46, 48-47, 48-47", es: "Main event · 49-46, 48-47, 48-47" } },
+      { fight: "Ian Machado Garry def. Yaroslav Amosov", method: "TKO", note: { fr: "Co-main event · R4, 3:48", en: "Co-main event · R4, 3:48", es: "Co-main event · R4, 3:48" } },
+      { fight: "Luke Riley def. Gabriel Santos", method: "Décision unanime", note: "R3, 5:00" },
+      { fight: "Levan Chokheli def. Islam Dulatov", method: "Décision partagée", note: "R3, 5:00" },
+      { fight: "Mairon Santos def. Akbar Abdullaev", method: "KO", note: "R2, 0:44" },
+      { fight: "Magomed Tuchalov def. Ion Cutelaba", method: "Décision partagée", note: "R3, 5:00" },
+      { fight: "Pavel Andrusca def. Mahammadali Osmanli", method: "Décision partagée", note: "Prelims · R3, 5:00" },
+      { fight: "Jafel Filho def. Bruno Silva", method: "Soumission", note: "Prelims · R1, 3:23" },
+    ],
+    note: {
+      fr: "Remplaçant de Shara Magomedov trois jours avant le combat, Roman Kopylov bat Israel Adesanya aux points (5e défaite de suite pour l'ancien champion). Ian Machado Garry arrête Yaroslav Amosov au 4e round.",
+      en: "Stepping in for Shara Magomedov on three days' notice, Roman Kopylov outpointed Israel Adesanya (the former champion's fifth straight loss). Ian Machado Garry stopped Yaroslav Amosov in round 4.",
+      es: "Como reemplazo de Shara Magomedov con tres días de aviso, Roman Kopylov venció a los puntos a Israel Adesanya (quinta derrota seguida del excampeón). Ian Machado Garry detuvo a Yaroslav Amosov en el cuarto asalto.",
+    },
+  },
+  {
     iso: "2026-11-21",
     name: "UFC Fight Night : Procházka vs. Stirling",
     location: "ABHA Arena, Doha",
