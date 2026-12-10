@@ -227,8 +227,8 @@ insert into public.fighters (id, nom, categorie, taille, allonge, victoires, def
   ('f224', 'Jean-Paul Lebosnoyani', 'Poids welter', 180, 183, 12, 2, 0, 33, 42, 25, 49, 46, 80, 0, 3, 0, 0, 0, null, '1999-01-27', array['jjb']::text[]),
   ('f225', 'Farman Hasanov', 'Poids welter', 183, 188, 6, 1, 0, 67, 0, 33, 38, 58, null, 0, 1, 1, 0, 0, null, '1995-08-01', array['lutte']::text[]),
   ('f226', 'Davey Grant', 'Poids coq', 173, 175, 18, 9, 0, 22, 50, 28, 45, 39, 65, 0, 9, 8, 0, 0, null, '1985-12-18', array['mma']::text[]),
-  ('f227', 'Elijah Smith', 'Poids coq', 175, 180, 11, 1, 0, 55, 18, 27, 55, null, 46, 0, 4, 0, 0, 0, null, null, array['mma']::text[]),
-  ('f228', 'Seokhyeon Ko', 'Poids welter', 178, 180, 14, 3, 0, 43, 0, 57, 50, 59, 50, 0, 3, 1, 0, 0, null, null, array['judo']::text[]),
+  ('f227', 'Elijah Smith', 'Poids coq', 175, 180, 11, 1, 0, 55, 18, 27, 55, null, 46, 0, 4, 0, 0, 0, null, '2002-09-05', array['mma']::text[]),
+  ('f228', 'Seokhyeon Ko', 'Poids welter', 178, 180, 14, 3, 0, 43, 0, 57, 50, 59, 50, 0, 3, 1, 0, 0, null, '1993-09-24', array['judo']::text[]),
   ('f229', 'Wellington Turman', 'Poids welter', 183, 183, 18, 9, 0, 22, 44, 34, 51, 21, 43, 0, 3, 7, 0, 0, null, '1996-07-22', array['jjb']::text[]),
   ('f230', 'Billy Elekana', 'Poids mi-lourd', 188, 196, 10, 3, 0, 30, 30, 40, 56, 25, null, 0, 3, 2, 0, 0, null, '1995-05-28', array['mma']::text[]),
   ('f231', 'Lucas Fernando', 'Poids mi-lourd', 191, 203, 15, 3, 0, 54, 13, 33, 60, null, null, 0, 2, 0, 0, 0, null, '1997-01-10', array['mma']::text[]),
@@ -240,10 +240,10 @@ insert into public.fighters (id, nom, categorie, taille, allonge, victoires, def
   ('f237', 'Luis Gurule', 'Poids mouche', 165, 163, 12, 4, 0, 42, 8, 50, 41, 23, 75, 0, 2, 4, 0, 0, null, '1993-11-16', array['lutte']::text[]),
   ('f238', 'Shamil Gaziev', 'Poids lourd', 191, 199, 15, 4, 0, 67, 20, 13, 44, 33, 86, 0, 4, 4, 0, 0, null, '1990-02-10', array['mma']::text[]),
   ('f239', 'Tallison Teixeira', 'Poids lourd', 203, 211, 10, 2, 0, 70, 10, 20, 53, 27, null, 0, 3, 2, 0, 0, 15, '1999-12-07', array['mma']::text[]),
-  ('f240', 'Aleksandre Topuria', 'Poids coq', 170, 173, 7, 2, 0, 43, 29, 28, 50, 33, 100, 0, 2, 1, 0, 0, null, null, array['boxe']::text[]),
+  ('f240', 'Aleksandre Topuria', 'Poids coq', 170, 173, 7, 2, 0, 43, 29, 28, 50, 33, 100, 0, 2, 1, 0, 0, null, '1996-01-28', array['boxe']::text[]),
   ('f241', 'Santiago Luna', 'Poids coq', 175, 188, 9, 1, 0, 33, 44, 23, 45, 63, 57, 0, 3, 1, 0, 0, null, '2004-08-06', array['mma']::text[]),
   ('f242', 'Alessandro Costa', 'Poids mouche', 163, 170, 17, 6, 0, 41, 41, 18, 48, 45, 70, 0, 5, 4, 0, 0, null, null, array['jjb']::text[]),
-  ('f243', 'Kyler Phillips', 'Poids coq', 173, 183, 12, 5, 0, 42, 17, 41, 43, 47, 75, 0, 5, 5, 0, 0, null, '1995-06-12', array['lutte', 'jjb']::text[]),
+  ('f243', 'Kyler Phillips', 'Poids coq', 173, 183, 12, 5, 0, 42, 17, 41, 43, 47, 75, 0, 6, 4, 0, 0, null, '1995-06-12', array['lutte', 'jjb']::text[]),
   ('f244', 'Ethyn Ewing', 'Poids coq', 168, 175, 10, 2, 0, 70, 10, 20, 55, 60, 100, 0, 2, 0, 0, 0, null, null, array['lutte', 'boxe']::text[])
 on conflict (id) do update set
   nom = excluded.nom,
