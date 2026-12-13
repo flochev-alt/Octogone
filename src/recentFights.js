@@ -13,11 +13,11 @@ export const RECENT_FIGHTS = {
   ],
   // Alex Pereira
   f002: [
+    { opponent: "Sergei Pavlovich", result: "V", method: "KO", event: "UFC 335" },
     { opponent: "Ciryl Gane", result: "D", method: "TKO", event: "UFC Freedom 250" },
     { opponent: "Magomed Ankalaev", result: "V", method: "TKO", event: "UFC 320" },
     { opponent: "Magomed Ankalaev", result: "D", method: "Décision unanime", event: "UFC 313" },
     { opponent: "Khalil Rountree Jr.", result: "V", method: "TKO", event: "UFC 307" },
-    { opponent: "Jiří Procházka", result: "V", method: "TKO", event: "UFC 303" },
   ],
   // Justin Gaethje
   f003: [
@@ -205,11 +205,11 @@ export const RECENT_FIGHTS = {
   ],
   // Charles Oliveira
   f026: [
+    { opponent: "Diego Lopes", result: "D", method: "KO", event: "UFC 335" },
     { opponent: "Max Holloway", result: "V", method: "Décision unanime", event: "UFC 326" },
     { opponent: "Mateusz Gamrot", result: "V", method: "Soumission", event: "UFC Fight Night : Oliveira vs. Gamrot" },
     { opponent: "Ilia Topuria", result: "D", method: "KO", event: "UFC 317" },
     { opponent: "Michael Chandler", result: "V", method: "Décision unanime", event: "UFC 309" },
-    { opponent: "Arman Tsarukyan", result: "D", method: "Décision partagée", event: "UFC 300" },
   ],
   // Max Holloway
   f027: [
@@ -309,11 +309,11 @@ export const RECENT_FIGHTS = {
   ],
   // Sergei Pavlovich
   f039: [
+    { opponent: "Alex Pereira", result: "D", method: "KO", event: "UFC 335" },
     { opponent: "Tallison Teixeira", result: "V", method: "KO", event: "UFC Fight Night : Song vs. Figueiredo" },
     { opponent: "Waldo Cortes-Acosta", result: "V", method: "Décision unanime", event: "UFC Fight Night : Walker vs. Zhang" },
     { opponent: "Jairzinho Rozenstruik", result: "V", method: "Décision unanime", event: "UFC Fight Night : Adesanya vs. Imavov" },
     { opponent: "Alexander Volkov", result: "D", method: "Décision unanime", event: "UFC on ABC : Whittaker vs. Aliskerov" },
-    { opponent: "Tom Aspinall", result: "D", method: "KO", event: "UFC 295" },
   ],
   // Josh Hokit
   f040: [
@@ -885,11 +885,11 @@ export const RECENT_FIGHTS = {
   ],
   // Diego Lopes
   f111: [
+    { opponent: "Charles Oliveira", result: "V", method: "KO", event: "UFC 335" },
     { opponent: "Steve Garcia", result: "V", method: "KO", event: "UFC Freedom 250" },
     { opponent: "Alexander Volkanovski", result: "D", method: "Décision unanime", event: "UFC 325" },
     { opponent: "Jean Silva", result: "V", method: "TKO", event: "Noche UFC : Lopes vs. Silva" },
     { opponent: "Alexander Volkanovski", result: "D", method: "Décision unanime", event: "UFC 314" },
-    { opponent: "Brian Ortega", result: "V", method: "Décision unanime", event: "UFC 306" },
   ],
   // Lerone Murphy
   f112: [
@@ -1189,11 +1189,11 @@ export const RECENT_FIGHTS = {
   ],
   // Brandon Moreno
   f149: [
+    { opponent: "Charles Johnson", result: "V", method: "Décision unanime", event: "UFC 335" },
     { opponent: "Joseph Morales", result: "V", method: "Décision partagée", event: "Noche UFC : Silva vs. Delgado" },
     { opponent: "Lone'er Kavanagh", result: "D", method: "Décision unanime", event: "UFC Fight Night : Moreno vs. Kavanagh" },
     { opponent: "Tatsuro Taira", result: "D", method: "TKO", event: "UFC 323" },
     { opponent: "Steve Erceg", result: "V", method: "Décision unanime", event: "UFC on ESPN : Moreno vs. Erceg" },
-    { opponent: "Amir Albazi", result: "V", method: "Décision unanime", event: "UFC Fight Night : Moreno vs. Albazi" },
   ],
   // Amir Albazi
   f150: [
@@ -1277,11 +1277,11 @@ export const RECENT_FIGHTS = {
   ],
   // Charles Johnson
   f160: [
+    { opponent: "Brandon Moreno", result: "D", method: "Décision unanime", event: "UFC 335" },
     { opponent: "Eduardo Henrique", result: "V", method: "Soumission", event: "UFC 330" },
     { opponent: "Asu Almabayev", result: "D", method: "Soumission", event: "UFC Fight Night : Fiziev vs. Torres" },
     { opponent: "Bruno Silva", result: "V", method: "Décision partagée", event: "UFC Fight Night : Emmett vs. Vallejos" },
     { opponent: "Alex Perez", result: "D", method: "TKO", event: "UFC 324" },
-    { opponent: "Lone'er Kavanagh", result: "V", method: "KO", event: "UFC Fight Night : Walker vs. Zhang" },
   ],
   // Raquel Pennington
   f161: [
@@ -1341,11 +1341,11 @@ export const RECENT_FIGHTS = {
   ],
   // Jacqueline Cavalcanti
   f168: [
+    { opponent: "Michelle Montague", result: "D", method: "Soumission", event: "UFC 335" },
     { opponent: "Ketlen Vieira", result: "D", method: "Décision unanime", event: "UFC Fight Night : Allen vs. Costa" },
     { opponent: "Mayra Bueno Silva", result: "V", method: "Décision unanime", event: "UFC Fight Night : Bonfim vs. Brown" },
     { opponent: "Julia Avila", result: "V", method: "Décision unanime", event: "UFC Fight Night : Cannonier vs. Rodrigues" },
     { opponent: "Nora Cornolle", result: "V", method: "Décision partagée", event: "UFC Fight Night : Moicano vs. Saint Denis" },
-    { opponent: "Josiane Nunes", result: "V", method: "Décision partagée", event: "UFC on ESPN : Cannonier vs. Borralho" },
   ],
   // Karol Rosa
   f169: [
@@ -1365,11 +1365,11 @@ export const RECENT_FIGHTS = {
   ],
   // Michelle Montague
   f171: [
+    { opponent: "Jacqueline Cavalcanti", result: "V", method: "Soumission", event: "UFC 335" },
     { opponent: "Mayra Bueno Silva", result: "V", method: "Décision unanime", event: "UFC Fight Night : Sterling vs. Zalal" },
     { opponent: "Luana Carolina", result: "V", method: "Décision unanime", event: "UFC Fight Night : Ulberg vs. Reyes" },
     { opponent: "Marília Morais", result: "V", method: "Soumission", event: "PFL 8 (2024)" },
     { opponent: "Karolina Sobek", result: "V", method: "Soumission", event: "Bellator Champions Series : Dublin" },
-    { opponent: "Abigail Montes", result: "V", method: "Soumission", event: "PFL 9 (2023)" },
   ],
   // Nora Cornolle
   f172: [
@@ -1627,11 +1627,11 @@ export const RECENT_FIGHTS = {
   ],
   // Angela Hill
   f204: [
+    { opponent: "Shanelle Dyer", result: "V", method: "Décision unanime", event: "UFC 335" },
     { opponent: "Xiong Jingnan", result: "V", method: "Décision unanime", event: "UFC Fight Night : Song vs. Figueiredo" },
     { opponent: "Fatima Kline", result: "D", method: "Décision unanime", event: "UFC 322" },
     { opponent: "Iasmin Lucindo", result: "D", method: "Décision unanime", event: "UFC on ESPN : Dolidze vs. Hernandez" },
     { opponent: "Ketlen Souza", result: "V", method: "Décision partagée", event: "UFC Fight Night : Cannonier vs. Rodrigues" },
-    { opponent: "Tabatha Ricci", result: "D", method: "Décision unanime", event: "UFC on ESPN : Cannonier vs. Borralho" },
   ],
   // Mizuki Inoue
   f205: [
@@ -1823,18 +1823,18 @@ export const RECENT_FIGHTS = {
   ],
   // Kyler Phillips
   f243: [
+    { opponent: "Ethyn Ewing", result: "D", method: "Décision unanime", event: "UFC 335" },
     { opponent: "Charles Jourdain", result: "D", method: "Décision unanime", event: "UFC Fight Night : Burns vs. Malott" },
     { opponent: "Vinicius Oliveira", result: "D", method: "Décision unanime", event: "UFC 318" },
     { opponent: "Rob Font", result: "D", method: "Décision unanime", event: "UFC Fight Night : Hernandez vs. Pereira" },
     { opponent: "Pedro Munhoz", result: "V", method: "Décision unanime", event: "UFC 299" },
-    { opponent: "Raoni Barcelos", result: "V", method: "Décision unanime", event: "UFC on ESPN : Sandhagen vs. Font" },
   ],
   // Ethyn Ewing
   f244: [
+    { opponent: "Kyler Phillips", result: "V", method: "Décision unanime", event: "UFC 335" },
     { opponent: "Rafael Estevam", result: "V", method: "TKO", event: "UFC Fight Night : Moicano vs. Duncan" },
     { opponent: "Malcolm Wellmaker", result: "V", method: "Décision unanime", event: "UFC 322" },
     { opponent: "Billy Brand", result: "V", method: "KO", event: "A1 Combat 32" },
     { opponent: "Santos Verdinez", result: "V", method: "KO", event: "LFA 200" },
-    { opponent: "Brandon Carrillo", result: "V", method: "TKO", event: "LXF 20" },
   ],
 };
