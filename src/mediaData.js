@@ -31,36 +31,30 @@ export const UPCOMING = [
     fighters: ["Carlos Prates", "Michael Morales"],
     highlight: true,
   },
-  {
-    iso: "2026-12-12",
-    name: "UFC 335",
-    start: "2026-12-13T02:00:00Z",
-    location: "T-Mobile Arena, Las Vegas",
-    main: {
-      fr: "Charles Oliveira vs. Diego Lopes (poids léger) — titre BMF",
-      en: "Charles Oliveira vs. Diego Lopes (lightweight) — BMF title",
-      es: "Charles Oliveira vs. Diego Lopes (peso ligero) — título BMF",
-    },
-    note: {
-      fr: "Également au programme : Alex Pereira vs. Sergei Pavlovich (poids lourd). Une revanche Sean Strickland vs. Nassourdine Imavov pour le titre des poids moyens est évoquée, sans officialisation à ce jour.",
-      en: "Also on the card: Alex Pereira vs. Sergei Pavlovich (heavyweight). A Sean Strickland vs. Nassourdine Imavov rematch for the middleweight title has been discussed but is not official yet.",
-      es: "También en la cartelera: Alex Pereira vs. Sergei Pavlovich (peso pesado). Se habla de una revancha Sean Strickland vs. Nassourdine Imavov por el título del peso medio, aún sin oficializar.",
-    },
-    card: [
-      { a: "Charles Oliveira", b: "Diego Lopes", cat: "Poids leger", belt: { fr: "Titre BMF", en: "BMF title", es: "Título BMF" } },
-      { a: "Alex Pereira", b: "Sergei Pavlovich", cat: "Poids lourd" },
-      { a: "Brandon Moreno", b: "Charles Johnson", cat: "Poids mouche" },
-      { a: "Kyler Phillips", b: "Ethyn Ewing", cat: "Poids coq" },
-      { a: "Jacqueline Cavalcanti", b: "Michelle Montague", cat: "Poids coq feminin", part: "early" },
-    ],
-    fighters: ["Charles Oliveira", "Diego Lopes"],
-    highlight: true,
-    badge: { fr: "Titre BMF", en: "BMF title", es: "Título BMF" },
-  },
 ];
 
 // "UFC Fight Night : X" garde l'espace avant les deux-points en français uniquement.
 export const RECENT_CARDS = [
+  {
+    iso: "2026-12-12",
+    name: "UFC 335",
+    location: "T-Mobile Arena, Las Vegas",
+    results: [
+      { fight: "Diego Lopes def. Charles Oliveira", method: "KO", note: { fr: "Main event · titre BMF · R1, 0:58", en: "Main event · BMF title · R1, 0:58", es: "Main event · título BMF · R1, 0:58" } },
+      { fight: "Alex Pereira def. Sergei Pavlovich", method: "KO", note: { fr: "Co-main event · R2, 2:28", en: "Co-main event · R2, 2:28", es: "Co-main event · R2, 2:28" } },
+      { fight: "Brandon Moreno def. Charles Johnson", method: "Décision unanime", note: "29-28 x3" },
+      { fight: "Jared Gordon def. King Green", method: "Décision unanime", note: "29-27 x3" },
+      { fight: "Damian Pinas def. Christopher Ewert", method: "TKO", note: "R1, 2:31" },
+      { fight: "Ethyn Ewing def. Kyler Phillips", method: "Décision unanime", note: "Prelims · 29-28, 29-28, 30-27" },
+      { fight: "Michelle Montague def. Jacqueline Cavalcanti", method: "Soumission", note: { fr: "Early prelims · Kimura (soumission technique) · R2, 2:20", en: "Early prelims · Kimura (technical submission) · R2, 2:20", es: "Early prelims · Kimura (sumisión técnica) · R2, 2:20" } },
+      { fight: "Angela Hill def. Shanelle Dyer", method: "Décision unanime", note: "Early prelims · 29-28 x3" },
+    ],
+    note: {
+      fr: "Diego Lopes met KO Charles Oliveira en 58 secondes et prend le titre BMF. Alex Pereira renverse Sergei Pavlovich au 2e round. Brandon Moreno bat Charles Johnson aux points.",
+      en: "Diego Lopes knocked out Charles Oliveira in 58 seconds to take the BMF title. Alex Pereira came back to stop Sergei Pavlovich in round 2. Brandon Moreno outpointed Charles Johnson.",
+      es: "Diego Lopes noqueó a Charles Oliveira en 58 segundos y se llevó el título BMF. Alex Pereira remontó para detener a Sergei Pavlovich en el segundo asalto. Brandon Moreno venció a los puntos a Charles Johnson.",
+    },
+  },
   {
     iso: "2026-12-05",
     name: "UFC Fight Night : Adesanya vs. Kopylov",
