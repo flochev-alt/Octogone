@@ -1,6 +1,6 @@
 // Champions des autres ligues (hors UFC) — affichés dans l'onglet Combattants, jamais dans le Simulateur.
 // Bilans vérifiés sur 2 sources (fiche Wikipédia + fiche Sherdog), 5 derniers combats du plus récent au plus ancien.
-// Résultats 2026 complétés par cagesidepress.com, lowkickmma.com, thegruelingtruth.com. Vérifié le 2026-10-30 ; PFL lourd mis à jour le 2026-11-15 ; KSW léger et ARES welter le 2026-11-22.
+// Résultats 2026 complétés par cagesidepress.com, lowkickmma.com, thegruelingtruth.com. Vérifié le 2026-10-30 ; PFL lourd mis à jour le 2026-11-15 ; KSW léger et ARES welter le 2026-11-22 ; ARES paille féminin (Jorand) le 2026-12-14.
 // Même forme que fightersData.js (rang 0 = champion) pour réutiliser la fiche combattant.
 
 const f = (r, opponent, method, event, date) => ({ result: r, opponent, method, event, date });
@@ -232,6 +232,18 @@ export const LEAGUE_FIGHTERS = [
       f("V", "Vladislav Gutu", SUB, "ARES 20", "2024-04-18"),
       f("V", "Henrique Shiguemoto", DU, "ARES 18", "2023-12-15"),
       f("V", "Mantas Kondratavičius", SUB, "ARES 16", "2023-06-23"),
+    ],
+  },
+
+  {
+    id: "ares-jorand", ligue: "ARES", nom: "Jade Jorand", categorie: "Poids paille feminin", rang: 0, female: true,
+    victoires: 6, defaites: 3, nuls: 0, nc: 0, naissance: "2000-10-10", pays: { fr: "France", en: "France", es: "Francia" },
+    recent: [
+      f("V", "Noelle Grandjean", "TKO", "ARES 46", "2026-12-11"),
+      f("V", "Adriana Fusini", "TKO", "ARES 39", "2026-04-03"),
+      f("D", "Leslie Hernandez", DU, "LFA 188", "2024-07-12"),
+      f("V", "Katie Perez", DU, "Combate Global : Briseno vs. Urena", "2023-07-08"),
+      f("V", "Irene Cabello", DU, "Combate Global : Gavidia vs. Vazquez", "2023-03-11"),
     ],
   },
 
