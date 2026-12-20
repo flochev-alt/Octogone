@@ -1,6 +1,6 @@
 // Champions des autres ligues (hors UFC) — affichés dans l'onglet Combattants, jamais dans le Simulateur.
 // Bilans vérifiés sur 2 sources (fiche Wikipédia + fiche Sherdog), 5 derniers combats du plus récent au plus ancien.
-// Résultats 2026 complétés par cagesidepress.com, lowkickmma.com, thegruelingtruth.com. Vérifié le 2026-10-30 ; PFL lourd mis à jour le 2026-11-15 ; KSW léger et ARES welter le 2026-11-22 ; ARES paille féminin (Jorand) le 2026-12-14.
+// Résultats 2026 complétés par cagesidepress.com, lowkickmma.com, thegruelingtruth.com. Vérifié le 2026-10-30 ; PFL lourd mis à jour le 2026-11-15 ; KSW léger et ARES welter le 2026-11-22 ; ARES paille féminin (Jorand) le 2026-12-14 ; KSW moyen et plume, PFL coq le 2026-12-20.
 // Même forme que fightersData.js (rang 0 = champion) pour réutiliser la fiche combattant.
 
 const f = (r, opponent, method, event, date) => ({ result: r, opponent, method, event, date });
@@ -74,6 +74,17 @@ export const LEAGUE_FIGHTERS = [
     ],
   },
   {
+    id: "pfl-lapilus", ligue: "PFL", nom: "Taylor Lapilus", categorie: "Poids coq", rang: 0,
+    victoires: 26, defaites: 4, nuls: 0, nc: 0, naissance: "1992-04-08", pays: { fr: "France", en: "France", es: "Francia" },
+    recent: [
+      f("V", "Mitch McKee", "KO", "PFL Lyon", "2026-12-19"),
+      f("V", "Jake Hadley", DU, "PFL Brussels", "2026-05-23"),
+      f("V", "Kasum Kasumov", "TKO", "PFL Dubai", "2026-02-07"),
+      f("V", "Liam Gittins", DU, "PFL Lyon", "2025-12-13"),
+      f("V", "Ali Taleb", DU, "PFL Europe 2", "2025-07-05"),
+    ],
+  },
+  {
     id: "pfl-shaydullaev", ligue: "PFL", nom: "Razhabali Shaydullaev", categorie: "Poids plume", rang: 0,
     victoires: 20, defaites: 0, nuls: 0, nc: 0, naissance: "2000-10-11", pays: { fr: "Kirghizistan", en: "Kyrgyzstan", es: "Kirguistán" },
     note: { fr: "Aussi champion RIZIN", en: "Also RIZIN champion", es: "También campeón de RIZIN" },
@@ -133,15 +144,14 @@ export const LEAGUE_FIGHTERS = [
     ],
   },
   {
-    id: "ksw-pawlak", ligue: "KSW", nom: "Paweł Pawlak", categorie: "Poids moyen", rang: 0,
-    victoires: 26, defaites: 4, nuls: 1, nc: 0, naissance: "1989-02-08", pays: { fr: "Pologne", en: "Poland", es: "Polonia" },
-    note: { fr: "Champion intérimaire : Piotr Kuberski", en: "Interim champion: Piotr Kuberski", es: "Campeón interino: Piotr Kuberski" },
+    id: "ksw-kuberski", ligue: "KSW", nom: "Piotr Kuberski", categorie: "Poids moyen", rang: 0,
+    victoires: 19, defaites: 1, nuls: 0, nc: 0, naissance: null, pays: { fr: "Pologne", en: "Poland", es: "Polonia" },
     recent: [
-      f("V", "Mamed Khalidov", "TKO", "KSW 117", "2026-04-18"),
-      f("V", "Laïd Zerhouni", SUB, "KSW 113", "2025-12-20"),
-      f("V", "Damian Janikowski", DU, "KSW 96", "2024-07-20"),
-      f("V", "Michał Materla", DU, "KSW 89", "2023-12-16"),
-      f("V", "Tomasz Romanowski", "TKO", "KSW 83", "2023-06-03"),
+      f("V", "Paweł Pawlak", "KO", "KSW 124", "2026-12-19"),
+      f("V", "Michał Michalski", "TKO", "KSW 118", "2026-05-16"),
+      f("V", "Radosław Paczuski", "KO", "KSW 109", "2025-08-09"),
+      f("V", "Tomasz Romanowski", "TKO", "KSW 104", "2025-03-08"),
+      f("V", "Damian Janikowski", "TKO", "KSW 100", "2024-11-16"),
     ],
   },
   {
@@ -168,13 +178,13 @@ export const LEAGUE_FIGHTERS = [
   },
   {
     id: "ksw-kaczmarczyk", ligue: "KSW", nom: "Patryk Kaczmarczyk", categorie: "Poids plume", rang: 0,
-    victoires: 14, defaites: 3, nuls: 0, nc: 0, naissance: "1998-06-23", pays: { fr: "Pologne", en: "Poland", es: "Polonia" },
+    victoires: 15, defaites: 3, nuls: 0, nc: 0, naissance: "1998-06-23", pays: { fr: "Pologne", en: "Poland", es: "Polonia" },
     recent: [
+      f("V", "Josef Štummer", SUB, "KSW 124", "2026-12-19"),
       f("V", "Leo Brichta", SUB, "KSW 119", "2026-06-20"),
       f("V", "Adam Soldaev", SUB, "KSW 112", "2025-11-15"),
       f("V", "Ahmed Vila", DU, "KSW 102", "2025-01-25"),
       f("D", "Robert Ruchała", "KO", "KSW 94", "2024-05-11"),
-      f("V", "Daniel Rutkowski", DU, "KSW 88", "2023-11-11"),
     ],
   },
   {
@@ -285,5 +295,4 @@ export const LEAGUE_FIGHTERS = [
 
 // Ceintures sans titulaire, avec le combat qui doit l'attribuer.
 export const VACANT = [
-  { ligue: "PFL", categorie: "Poids coq", fight: "Taylor Lapilus vs. Mitch McKee", event: "PFL Lyon", date: "2026-12-19" },
 ];
