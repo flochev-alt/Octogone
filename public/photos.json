@@ -234,14 +234,13 @@
   "width": 1001
  },
  "Charles Oliveira": {
-  "url": "https://live.staticflickr.com/65535/51605585539_d7fba6ba9f_b.jpg",
-  "width": 1024,
-  "author": "re.silva",
-  "license": "Public Domain Mark 1.0",
-  "page": "https://www.flickr.com/photos/194205937@N07/51605585539",
-  "source": "Flickr",
-  "date": "",
-  "ufc": true
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Charles_Oliveira_UFC_%2851604933891%29.jpg/1280px-Charles_Oliveira_UFC_%2851604933891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Renan Silva",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Oliveira_UFC_(51604933891).jpg",
+  "source": "Wikimedia Commons",
+  "date": "2021-10-05",
+  "width": 6000
  },
  "Chuck Liddell": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Chuck_Liddell_2010.jpg/1280px-Chuck_Liddell_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -847,15 +846,6 @@
   "date": "2024-05-31",
   "width": 733
  },
- "Paweł Pawlak": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Pawe%C5%82_Pawlak_%28zawodnik_MMA%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "author": "WINNY LIVE",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Pawe%C5%82_Pawlak_(zawodnik_MMA).png",
-  "source": "Wikimedia Commons",
-  "date": "2023-11-08",
-  "width": 1139
- },
  "Petr Yan": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Vladimir_Putin_at_award_ceremonies_%282026-04-22%29_24%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "author": "kremlin.ru",
@@ -864,6 +854,15 @@
   "source": "Wikimedia Commons",
   "date": "2026-04-22",
   "width": 991
+ },
+ "Piotr Kuberski": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Piotr_Kuberski.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "TELEMAGAZYN",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Piotr_Kuberski.png",
+  "source": "Wikimedia Commons",
+  "date": "2026-09-06",
+  "width": 1201
  },
  "Quillan Salkilld": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Qsalkilld.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -947,14 +946,13 @@
   "width": 522
  },
  "Ronda Rousey": {
-  "url": "https://live.staticflickr.com/65535/54999813062_0d9a06b764_b.jpg",
-  "width": 1024,
-  "author": "sikarklub",
-  "license": "Public Domain Mark 1.0",
-  "page": "https://www.flickr.com/photos/57350999@N08/54999813062",
-  "source": "Flickr",
-  "date": "",
-  "ufc": true
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Rousey_HOF_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "Shared Account",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rousey_HOF_2018_(cropped).jpg",
+  "source": "Wikimedia Commons",
+  "date": "2018-04-06",
+  "width": 1133
  },
  "Rose Namajunas": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Rose_Namajunas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
