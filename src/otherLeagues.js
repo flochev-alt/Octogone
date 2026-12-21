@@ -123,7 +123,7 @@ export const LEAGUE_FIGHTERS = [
   {
     id: "ksw-de-fries", ligue: "KSW", nom: "Phil De Fries", categorie: "Poids lourd", rang: 0,
     victoires: 29, defaites: 6, nuls: 0, nc: 1, naissance: "1986-04-21", pays: { fr: "Angleterre", en: "England", es: "Inglaterra" },
-    note: { fr: "Champion intérimaire : Štefan Vojčák", en: "Interim champion: Štefan Vojčák", es: "Campeón interino: Štefan Vojčák" },
+    note: { fr: "Champion intérimaire : Artur Szpilka", en: "Interim champion: Artur Szpilka", es: "Campeón interino: Artur Szpilka" },
     recent: [
       f("V", "Marcin Wójcik", SUB, "KSW 117", "2026-04-18"),
       f("V", "Štefan Vojčák", "TKO", "KSW 111", "2025-10-18"),
