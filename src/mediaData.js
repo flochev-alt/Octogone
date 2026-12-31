@@ -11,6 +11,21 @@
 // Seuls les combats confirmés par au moins deux sources y figurent.
 export const UPCOMING = [
   {
+    iso: "2027-01-16",
+    name: "UFC Fight Night : Rodríguez vs. Garcia",
+    location: "American Airlines Center, Dallas",
+    main: {
+      fr: "Yair Rodríguez vs. Steve Garcia (poids plume)",
+      en: "Yair Rodríguez vs. Steve Garcia (featherweight)",
+      es: "Yair Rodríguez vs. Steve Garcia (peso pluma)",
+    },
+    card: [
+      { a: "Yair Rodríguez", b: "Steve Garcia", cat: "Poids plume" },
+    ],
+    fighters: ["Yair Rodríguez", "Steve Garcia"],
+    highlight: true,
+  },
+  {
     iso: "2027-01-30",
     name: "UFC 336",
     location: "Scotiabank Arena, Toronto, Canada",
